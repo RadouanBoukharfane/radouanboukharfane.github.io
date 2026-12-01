@@ -15,7 +15,7 @@ FluidSim Lab brings together researchers in fluid mechanics, applied mathematics
   <article class="member-card"><img src="/images/samir.jpg" alt="Samir Eloteby"><div><h3>Samir Eloteby</h3><p class="member-role">Graduate Research Assistant · since 2022</p><p class="member-meta">Computational methods, high-speed flows and DNS. Engineering degree, EMINES.</p></div></article>
   <article class="member-card"><img src="/images/abdemlak.jpg" alt="Abdelmalek Bouaziz"><div><h3>Abdelmalek Bouaziz</h3><p class="member-role">PhD Student · since 2024</p><p class="member-meta">Turbulence, LES and wind turbines. BSc and MSc, Cadi Ayyad University.</p></div></article>
   <article class="member-card"><img src="/images/oum.jpg" alt="Oumkalthoum M'hamdi"><div><h3>Oumkalthoum M'hamdi</h3><p class="member-role">PhD Student · since 2025</p><p class="member-meta">Machine learning, LES and wind turbines. Engineering degree, ENSAM Meknès.</p></div></article>
-  <article class="member-card"><div class="member-initials" aria-hidden="true">HB</div><div><h3>Hanane BOUJOUDAR</h3><p class="member-role">PhD Student · since 2026</p><p class="member-meta">Doctoral research in computational fluid dynamics.</p></div></article>
+  <article class="member-card"><div class="member-initials" aria-hidden="true">HB</div><div><h3>Hanane BOUJOUDAR</h3><p class="member-role">PhD Student · since 2026</p><p class="member-meta">Machine-learning-assisted modelling and prediction of wind-turbine wake dynamics.</p></div></article>
 </div>
 
 ## Alumni
@@ -27,6 +27,7 @@ FluidSim Lab brings together researchers in fluid mechanics, applied mathematics
   <li><strong>Smail Boughou, PhD</strong> · 2021–2024<br>Low-Reynolds-number effects in bio-inspired aerodynamics.</li>
   <li><strong>Safae El Misaoui, PhD</strong> · 2021–2023<br>CFD modelling of phosphate-fertiliser processes.</li>
   <li><strong>Khaoula Adjane</strong> · Research intern, 2024<br>OpenACC acceleration of a structured compressible-flow solver.</li>
+  <li><strong>Ahmed Ez-Zouine</strong> · Research intern<br>Modernisation and portability of a legacy scientific solver from Fortran to modern C++, with an emphasis on maintainability, performance and cross-platform execution.</li>
   <li><strong>Elouali Khayya</strong> · Research intern, 2022<br>Dynamic mode decomposition for fluid dynamics.</li>
   <li><strong>Imad Eddine Maach</strong> · Research intern, 2022<br>Machine-learning-accelerated computational fluid dynamics.</li>
 </ul>
