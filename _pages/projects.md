@@ -20,12 +20,19 @@ FluidSim Lab brings together researchers in fluid mechanics, applied mathematics
 
 ## Alumni
 
+### Former PhD students
+
 <ul class="alumni-list">
   <li><strong>Sarah Baaziz, PhD</strong> · 2022–2026<br>Turbulence, DNS/LES, reacting multicomponent flows and GPU acceleration.</li>
   <li><strong>Azzedine Zaidni, PhD</strong> · 2022–2025<br>Two-phase fluid dynamics, metriplectic formulation and well-posedness analysis.</li>
   <li><strong>Marwane Elkarii, PhD</strong> · 2021–2023<br>CFD and uncertainty quantification for slurry transport.</li>
   <li><strong>Smail Boughou, PhD</strong> · 2021–2024<br>Low-Reynolds-number effects in bio-inspired aerodynamics.</li>
   <li><strong>Safae El Misaoui, PhD</strong> · 2021–2023<br>CFD modelling of phosphate-fertiliser processes.</li>
+</ul>
+
+### Former research interns
+
+<ul class="alumni-list">
   <li><strong>Khaoula Adjane</strong> · Research intern, 2024<br>OpenACC acceleration of a structured compressible-flow solver.</li>
   <li><strong>Ahmed Ez-Zouine</strong> · Research intern<br>Modernisation and portability of a legacy scientific solver from Fortran to modern C++, with an emphasis on maintainability, performance and cross-platform execution.</li>
   <li><strong>Elouali Khayya</strong> · Research intern, 2022<br>Dynamic mode decomposition for fluid dynamics.</li>
