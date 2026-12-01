@@ -12,7 +12,7 @@ excerpt: "The people behind FluidSim Lab"
     <h1>One team, many scales of fluid motion.</h1>
     <p>We bring together researchers in fluid mechanics, applied mathematics, scientific machine learning and high-performance computing.</p>
   </div>
-  <aside class="team-hero__note"><strong>Research culture</strong><span>Curiosity, rigorous computation and open collaboration.</span></aside>
+  <aside class="team-hero__note"><strong>Research culture</strong> <span>Curiosity, rigorous computation and open collaboration.</span></aside>
 </section>
 
 <section class="team-section" aria-labelledby="current-members">

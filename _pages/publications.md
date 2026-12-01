@@ -1,13 +1,29 @@
 ---
-layout: archive
+layout: home
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
 
 {% include base_path %}
 
-<div class="notice--info social-icons">Complete profiles and citation metrics: <a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap"></i> Google Scholar</a> &#124; <a href="{{ site.author.researchgate }}"><i class="ai ai-researchgate-square" aria-hidden="true"></i> ResearchGate</a> &#124; <a href="{{ site.author.orcid }}"><i class="ai ai-orcid"></i> ORCID</a></div>
+<section class="publications-hero">
+  <div>
+    <p class="publications-kicker">FluidSim Lab · Research output</p>
+    <h1>Ideas, methods and discoveries in motion.</h1>
+    <p>Peer-reviewed articles, conference papers and preprints spanning computational fluid dynamics, turbulence, scientific computing and data-driven modelling.</p>
+  </div>
+  <aside class="publications-hero__areas" aria-label="Research areas"><span>Turbulence</span><span>High-speed flows</span><span>Wind energy</span><span>Scientific computing</span></aside>
+</section>
+
+<nav class="publication-profiles" aria-label="Publication profiles">
+  <span>Complete profiles and citation metrics</span>
+  <a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+  <a href="{{ site.author.researchgate }}"><i class="ai ai-researchgate-square" aria-hidden="true"></i> ResearchGate</a>
+  <a href="{{ site.author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
+</nav>
+
+<div class="publication-intro"><p class="academic-eyebrow">Bibliography</p><h2>Publications by year</h2><p>Select a title to access the publisher page, preprint or conference record.</p></div>
 
 <div class="publication-list" markdown="1">
 
